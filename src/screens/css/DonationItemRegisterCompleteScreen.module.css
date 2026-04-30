@@ -1,0 +1,72 @@
+.screen {
+  position: relative;
+  width: 390px;
+  height: 844px;
+  background-color: #fff;
+  overflow: hidden;
+  font-family: Inter, sans-serif;
+}
+
+.completeCircle {
+  position: absolute;
+  top: 279px;
+  left: 82px;
+  width: 220px;
+  height: 220px;
+  border-radius: 50%;
+  background-color: #678AFF;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.completeIcon {
+  font-size: 128px;
+  font-weight: 400;
+  color: #fff;
+  line-height: 1;
+  margin-top: -10px;
+}
+
+.completeMessage {
+  position: absolute;
+  top: 517px;
+  left: 15px;
+  width: 360px;
+  font-size: 40px;
+  font-weight: 400;
+  color: #000;
+  font-family: Inter, sans-serif;
+  text-align: center;
+  line-height: 48px;
+}
+
+.footer {
+  position: absolute;
+  top: 748px;
+  left: 0;
+  width: 390px;
+  height: 96px;
+  background-color: #525252;
+}
+
+.listBtn {
+  position: absolute;
+  top: 22px;
+  left: 130px;
+  width: 130px;
+  height: 52px;
+  background-color: #fff;
+  border-radius: 10px;
+  box-shadow: 5px 5px 5px rgba(0, 0, 0, 0.25);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+}
+
+.listBtnText {
+  font-size: 32px;
+  font-weight: 400;
+  color: #000;
+}

@@ -1,0 +1,131 @@
+.screen {
+  position: relative;
+  width: 390px;
+  height: 844px;
+  background-color: #fff;
+  overflow: hidden;
+  font-family: Inter, sans-serif;
+}
+
+.userIdLabel {
+  position: absolute;
+  top: 185px;
+  left: 27px;
+  font-size: 24px;
+  font-weight: 400;
+  color: #000;
+  font-family: Inter, sans-serif;
+  line-height: 29px;
+}
+
+.userIdInput {
+  position: absolute;
+  top: 223px;
+  left: 27px;
+  width: 337px;
+  height: 55px;
+  background-color: #fff;
+  border: 1px solid #000;
+  box-shadow: 5px 5px 4px rgba(0, 0, 0, 0.25);
+  box-sizing: border-box;
+  padding: 0 12px;
+  font-size: 18px;
+}
+
+.passwordLabel {
+  position: absolute;
+  top: 332px;
+  left: 27px;
+  font-size: 24px;
+  font-weight: 400;
+  color: #000;
+  font-family: Inter, sans-serif;
+  line-height: 29px;
+}
+
+.passwordInput {
+  position: absolute;
+  top: 367px;
+  left: 27px;
+  width: 337px;
+  height: 55px;
+  background-color: #fff;
+  border: 1px solid #000;
+  box-shadow: 5px 5px 4px rgba(0, 0, 0, 0.25);
+  box-sizing: border-box;
+  padding: 0 12px;
+  font-size: 18px;
+}
+
+.newPasswordLabel {
+  position: absolute;
+  top: 476px;
+  left: 27px;
+  font-size: 24px;
+  font-weight: 400;
+  color: #000;
+  font-family: Inter, sans-serif;
+  line-height: 29px;
+}
+
+.newPasswordInput {
+  position: absolute;
+  top: 512px;
+  left: 27px;
+  width: 337px;
+  height: 55px;
+  background-color: #fff;
+  border: 1px solid #000;
+  box-shadow: 5px 5px 4px rgba(0, 0, 0, 0.25);
+  box-sizing: border-box;
+  padding: 0 12px;
+  font-size: 18px;
+}
+
+.loginButton {
+  position: absolute;
+  top: 756px;
+  left: 184px;
+  width: 174px;
+  height: 59px;
+  background-color: #fff;
+  border: 1px solid #000;
+  border-radius: 10px;
+  box-shadow: 5px 5px 10px rgba(0, 0, 0, 0.25);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  font: inherit;
+}
+
+.loginButton:disabled {
+  cursor: not-allowed;
+  opacity: 0.65;
+}
+
+.loginButtonText {
+  font-size: 24px;
+  font-weight: 400;
+  color: #000;
+}
+
+.statusMessage {
+  position: absolute;
+  top: 590px;
+  left: 27px;
+  width: 337px;
+  font-size: 14px;
+  color: #1a5f20;
+  line-height: 1.5;
+}
+
+.errorMessage {
+  position: absolute;
+  top: 590px;
+  left: 27px;
+  width: 337px;
+  font-size: 14px;
+  color: #b00020;
+  line-height: 1.5;
+}

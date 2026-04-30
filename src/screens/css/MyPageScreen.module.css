@@ -1,0 +1,174 @@
+.screen {
+  position: relative;
+  width: 390px;
+  height: 844px;
+  background-color: #fff;
+  overflow: hidden;
+  font-family: Inter, sans-serif;
+}
+
+.contentBg {
+  position: absolute;
+  top: 134px;
+  left: 0;
+  width: 390px;
+  height: 614px;
+  background-color: #D9D9D9;
+}
+
+.scrollArea {
+  position: absolute;
+  top: 152px;
+  left: 0;
+  width: 390px;
+  height: 596px;
+  overflow-y: auto;
+  box-sizing: border-box;
+  padding: 12px 16px 18px;
+}
+
+.pageTitle {
+  margin: 0 8px 12px;
+  font-size: 24px;
+  font-weight: 400;
+  color: #000;
+}
+
+.profileSection {
+  margin: 0 8px 12px;
+  padding: 12px;
+  border: 1px solid #000;
+  background-color: #fff;
+  box-shadow: 4px 4px 4px rgba(0, 0, 0, 0.18);
+}
+
+.profileText {
+  margin: 0 0 6px;
+  font-size: 14px;
+  color: #111;
+}
+
+.noteText {
+  margin: 0;
+  font-size: 12px;
+  color: #666;
+}
+
+.formCard {
+  margin: 0 8px 12px;
+  padding: 12px;
+  border: 1px solid #000;
+  background-color: #fff;
+  box-shadow: 4px 4px 4px rgba(0, 0, 0, 0.18);
+}
+
+.toggleButton {
+  width: 100%;
+  height: 42px;
+  border: 1px solid #000;
+  border-radius: 10px;
+  background-color: #fff;
+  box-shadow: 4px 4px 4px rgba(0, 0, 0, 0.18);
+  font-size: 15px;
+  color: #111;
+  cursor: pointer;
+}
+
+.formTitle {
+  margin: 12px 0 10px;
+  font-size: 20px;
+  font-weight: 400;
+  color: #000;
+}
+
+.inputLabel {
+  display: block;
+  margin: 0 0 4px;
+  font-size: 14px;
+  color: #111;
+}
+
+.input {
+  width: 100%;
+  height: 42px;
+  margin: 0 0 10px;
+  border: 1px solid #000;
+  box-shadow: 4px 4px 4px rgba(0, 0, 0, 0.18);
+  box-sizing: border-box;
+  padding: 0 10px;
+  font-size: 16px;
+}
+
+.statusMessage {
+  margin: 2px 0 10px;
+  color: #1a5f20;
+  font-size: 13px;
+}
+
+.errorMessage {
+  margin: 2px 0 10px;
+  color: #b00020;
+  font-size: 13px;
+}
+
+.submitButton {
+  width: 100%;
+  height: 44px;
+  border: 1px solid #000;
+  border-radius: 10px;
+  background-color: #fff;
+  box-shadow: 4px 4px 4px rgba(0, 0, 0, 0.18);
+  font-size: 16px;
+  color: #111;
+  cursor: pointer;
+}
+
+.submitButton:disabled {
+  cursor: not-allowed;
+  opacity: 0.65;
+}
+
+.confirmCard {
+  margin-top: 12px;
+  padding: 10px;
+  border: 1px solid #000;
+  border-radius: 8px;
+  background-color: #f5f5f5;
+}
+
+.confirmTitle {
+  margin: 0 0 6px;
+  font-size: 14px;
+  font-weight: 700;
+  color: #111;
+}
+
+.confirmText {
+  margin: 0 0 8px;
+  font-size: 13px;
+  color: #333;
+}
+
+.footer {
+  position: absolute;
+  top: 748px;
+  left: 0;
+  width: 390px;
+  height: 96px;
+  background-color: #525252;
+}
+
+.backButton {
+  position: absolute;
+  top: 24px;
+  left: 108px;
+  width: 174px;
+  height: 48px;
+  border: none;
+  border-radius: 10px;
+  background-color: #fff;
+  box-shadow: 5px 5px 5px rgba(0, 0, 0, 0.25);
+  color: #000;
+  font-size: 16px;
+  cursor: pointer;
+}

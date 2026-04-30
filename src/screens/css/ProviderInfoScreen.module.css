@@ -1,0 +1,126 @@
+.screen {
+  position: relative;
+  width: 390px;
+  height: 844px;
+  background-color: #fff;
+  overflow: hidden;
+  font-family: Inter, sans-serif;
+}
+
+.contentBg {
+  position: absolute;
+  top: 134px;
+  left: 0;
+  width: 390px;
+  height: 614px;
+  background-color: #D9D9D9;
+}
+
+.scrollArea {
+  position: absolute;
+  top: 152px;
+  left: 0;
+  width: 390px;
+  height: 596px;
+  overflow-y: auto;
+  box-sizing: border-box;
+  padding: 12px 0 16px;
+}
+
+.pageTitle {
+  margin: 0 23px 14px;
+  font-size: 24px;
+  font-weight: 400;
+  color: #000;
+}
+
+.summaryCard {
+  width: 344px;
+  margin: 0 auto 12px;
+  padding: 16px 18px;
+  box-sizing: border-box;
+  background-color: #fff;
+  border: 1px solid #000;
+  box-shadow: 5px 5px 5px rgba(0, 0, 0, 0.25);
+}
+
+.providerName {
+  margin: 0 0 8px;
+  font-size: 22px;
+  color: #000;
+}
+
+.reviewCount {
+  margin: 0;
+  font-size: 15px;
+  color: #333;
+}
+
+.cardsContainer {
+  position: relative;
+  width: 390px;
+}
+
+.reviewCard {
+  position: absolute;
+  left: 23px;
+  width: 344px;
+  min-height: 122px;
+  padding: 16px 18px;
+  box-sizing: border-box;
+  background-color: #fff;
+  border: 1px solid #000;
+  box-shadow: 5px 5px 5px rgba(0, 0, 0, 0.25);
+}
+
+.reviewNumber {
+  display: block;
+  margin-bottom: 10px;
+  font-size: 15px;
+  color: #333;
+}
+
+.reviewText {
+  display: block;
+  font-size: 16px;
+  color: #000;
+  line-height: 24px;
+  white-space: pre-wrap;
+}
+
+.statusText {
+  margin: 12px 23px 0;
+  color: #111;
+  font-size: 15px;
+}
+
+.errorText {
+  margin: 12px 23px 0;
+  width: 344px;
+  color: #b00020;
+  font-size: 14px;
+}
+
+.footer {
+  position: absolute;
+  top: 748px;
+  left: 0;
+  width: 390px;
+  height: 96px;
+  background-color: #525252;
+}
+
+.footerBtn {
+  position: absolute;
+  top: 24px;
+  left: 108px;
+  width: 174px;
+  height: 48px;
+  border: none;
+  border-radius: 10px;
+  background-color: #fff;
+  box-shadow: 5px 5px 5px rgba(0, 0, 0, 0.25);
+  color: #000;
+  font-size: 16px;
+  cursor: pointer;
+}

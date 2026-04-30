@@ -1,0 +1,124 @@
+.screen {
+  position: relative;
+  width: 390px;
+  height: 844px;
+  background-color: #fff;
+  overflow: hidden;
+  font-family: Inter, sans-serif;
+}
+
+.scrollArea {
+  position: absolute;
+  top: 152px;
+  left: 0;
+  width: 390px;
+  height: 596px;
+  overflow-y: auto;
+}
+
+.mainImage {
+  position: absolute;
+  top: 0;
+  left: 30px;
+  width: 317px;
+  height: 315px;
+  background-color: #A3ABFF;
+  box-shadow: 0px 4px 4px rgba(0, 0, 0, 0.25);
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.mainImageContent {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.imageFallbackText {
+  font-size: 16px;
+  color: #fff;
+}
+
+.providerName {
+  position: absolute;
+  top: 443px;
+  left: 29px;
+  font-size: 16px;
+  font-weight: 400;
+  color: #000;
+  line-height: 19px;
+}
+
+.providerSuffix {
+  position: absolute;
+  top: 443px;
+  left: 134px;
+  font-size: 16px;
+  font-weight: 400;
+  color: #000;
+  line-height: 19px;
+}
+
+.itemName {
+  position: absolute;
+  top: 469px;
+  left: 29px;
+  width: 267px;
+  font-size: 24px;
+  font-weight: 400;
+  color: #000;
+  line-height: 29px;
+}
+
+.itemDesc {
+  position: absolute;
+  top: 516px;
+  left: 29px;
+  width: 325px;
+  font-size: 13px;
+  font-weight: 400;
+  color: #000;
+  line-height: 20px;
+}
+
+.errorText {
+  position: absolute;
+  top: 670px;
+  left: 29px;
+  width: 325px;
+  margin: 0;
+  font-size: 13px;
+  color: #b00020;
+}
+
+.footer {
+  position: absolute;
+  top: 748px;
+  left: 0;
+  width: 390px;
+  height: 96px;
+  background-color: #525252;
+}
+
+.msgBtn {
+  position: absolute;
+  top: 19px;
+  left: 53px;
+  width: 281px;
+  height: 58px;
+  background-color: #fff;
+  border-radius: 10px;
+  box-shadow: 5px 5px 5px rgba(0, 0, 0, 0.25);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+}
+
+.msgBtnText {
+  font-size: 32px;
+  font-weight: 400;
+  color: #000;
+}

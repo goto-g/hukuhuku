@@ -1,0 +1,10 @@
+{
+  "type": "module",
+  "dependencies": {
+    "@aws-sdk/credential-provider-node": "latest",
+    "@aws-sdk/s3-presigned-post": "^3.1038.0",
+    "@smithy/hash-node": "latest",
+    "@smithy/protocol-http": "latest",
+    "@smithy/signature-v4": "latest"
+  }
+}

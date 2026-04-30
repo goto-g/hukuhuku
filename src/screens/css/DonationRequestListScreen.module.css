@@ -1,0 +1,164 @@
+.screen {
+  position: relative;
+  width: 390px;
+  height: 844px;
+  background-color: #fff;
+  overflow: hidden;
+  font-family: Inter, sans-serif;
+}
+
+.contentBg {
+  position: absolute;
+  top: 134px;
+  left: 0;
+  width: 390px;
+  height: 614px;
+  background-color: #D9D9D9;
+}
+
+.scrollArea {
+  position: absolute;
+  top: 152px;
+  left: 0;
+  width: 390px;
+  height: 596px;
+  overflow-y: auto;
+}
+
+/* カード */
+.card {
+  position: absolute;
+  left: 23px;
+  width: 344px;
+  height: 162px;
+  background-color: #fff;
+  border: 1px solid #000;
+  box-shadow: 5px 5px 5px rgba(0, 0, 0, 0.25);
+}
+
+.cardImage {
+  position: absolute;
+  top: 22px;
+  left: 20px;
+  width: 113px;
+  height: 118px;
+  background-color: #A3ABFF;
+  overflow: hidden;
+}
+
+.cardImageContent {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.cardProvider {
+  position: absolute;
+  top: 39px;
+  left: 151px;
+  font-size: 15px;
+  font-weight: 400;
+  color: #000;
+  font-family: Inter, sans-serif;
+  white-space: nowrap;
+}
+
+.cardName {
+  position: absolute;
+  top: 66px;
+  left: 151px;
+  font-size: 15px;
+  font-weight: 400;
+  color: #000;
+  font-family: Inter, sans-serif;
+}
+
+.cardDesc {
+  position: absolute;
+  top: 94px;
+  left: 152px;
+  width: 165px;
+  font-size: 15px;
+  font-weight: 400;
+  color: #000;
+  font-family: Inter, sans-serif;
+  overflow: hidden;
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+}
+
+/* フッター */
+.footer {
+  position: absolute;
+  top: 748px;
+  left: 0;
+  width: 390px;
+  height: 96px;
+  background-color: #525252;
+}
+
+.footerPrevBtn {
+  position: absolute;
+  top: 27px;
+  left: 35px;
+  width: 77px;
+  height: 42px;
+  background-color: #fff;
+  border-radius: 10px;
+  box-shadow: 5px 5px 5px rgba(0, 0, 0, 0.25);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+}
+
+.footerNextBtn {
+  position: absolute;
+  top: 24px;
+  left: 282px;
+  width: 77px;
+  height: 42px;
+  background-color: #fff;
+  border-radius: 10px;
+  box-shadow: 5px 5px 5px rgba(0, 0, 0, 0.25);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+}
+
+.footerBtnText {
+  font-size: 15px;
+  font-weight: 400;
+  color: #000;
+}
+
+.footerPageText {
+  position: absolute;
+  top: 39px;
+  left: 135px;
+  font-size: 15px;
+  font-weight: 400;
+  color: #fff;
+  font-family: Inter, sans-serif;
+}
+
+.statusText {
+  position: absolute;
+  top: 16px;
+  left: 23px;
+  margin: 0;
+  color: #111;
+  font-size: 15px;
+}
+
+.errorText {
+  position: absolute;
+  top: 16px;
+  left: 23px;
+  width: 344px;
+  margin: 0;
+  color: #b00020;
+  font-size: 14px;
+}

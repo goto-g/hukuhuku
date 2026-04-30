@@ -1,0 +1,163 @@
+.screen {
+  position: relative;
+  width: 390px;
+  height: 844px;
+  background-color: #fff;
+  overflow: hidden;
+  font-family: Inter, sans-serif;
+}
+
+.scrollArea {
+  position: absolute;
+  top: 152px;
+  left: 0;
+  width: 390px;
+  height: 596px;
+  overflow-y: auto;
+}
+
+.mainImage {
+  position: absolute;
+  top: 0;
+  left: 30px;
+  width: 317px;
+  height: 315px;
+  background-color: #A3ABFF;
+  box-shadow: 0px 4px 4px rgba(0, 0, 0, 0.25);
+}
+
+.sendBtn {
+  position: absolute;
+  top: 336px;
+  left: 40px;
+  width: 281px;
+  height: 58px;
+  background-color: #fff;
+  border: 1px solid #000;
+  border-radius: 10px;
+  box-shadow: 5px 5px 5px rgba(0, 0, 0, 0.25);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+}
+
+.sendBtnText {
+  font-size: 32px;
+  font-weight: 400;
+  color: #000;
+}
+
+/* メッセージカード */
+.messageCard {
+  position: absolute;
+  left: 15px;
+  width: 343px;
+  height: 157px;
+  background-color: #fff;
+  border: 1px solid #000;
+  border-radius: 15px;
+}
+
+.messageSender {
+  position: absolute;
+  top: 12px;
+  left: 12px;
+  font-size: 16px;
+  font-weight: 400;
+  color: #000;
+  font-family: Inter, sans-serif;
+  white-space: nowrap;
+}
+
+.messageSenderSuffix {
+  position: absolute;
+  top: 12px;
+  left: 115px;
+  font-size: 16px;
+  font-weight: 400;
+  color: #000;
+  font-family: Inter, sans-serif;
+}
+
+.messageTimestamp {
+  position: absolute;
+  top: 38px;
+  left: 15px;
+  font-size: 14px;
+  font-weight: 400;
+  color: #000;
+  font-family: Inter, sans-serif;
+}
+
+.messageBody {
+  position: absolute;
+  top: 69px;
+  left: 41px;
+  width: 285px;
+  font-size: 16px;
+  font-weight: 400;
+  color: #000;
+  font-family: Inter, sans-serif;
+  line-height: 24px;
+  overflow: hidden;
+  display: -webkit-box;
+  -webkit-line-clamp: 4;
+  -webkit-box-orient: vertical;
+}
+
+/* フッター */
+.footer {
+  position: absolute;
+  top: 748px;
+  left: 0;
+  width: 390px;
+  height: 96px;
+  background-color: #525252;
+}
+
+.footerPrevBtn {
+  position: absolute;
+  top: 27px;
+  left: 35px;
+  width: 77px;
+  height: 42px;
+  background-color: #fff;
+  border-radius: 10px;
+  box-shadow: 5px 5px 5px rgba(0, 0, 0, 0.25);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+}
+
+.footerNextBtn {
+  position: absolute;
+  top: 24px;
+  left: 282px;
+  width: 77px;
+  height: 42px;
+  background-color: #fff;
+  border-radius: 10px;
+  box-shadow: 5px 5px 5px rgba(0, 0, 0, 0.25);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+}
+
+.footerBtnText {
+  font-size: 15px;
+  font-weight: 400;
+  color: #000;
+}
+
+.footerPageText {
+  position: absolute;
+  top: 39px;
+  left: 135px;
+  font-size: 15px;
+  font-weight: 400;
+  color: #fff;
+  font-family: Inter, sans-serif;
+}
